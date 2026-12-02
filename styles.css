@@ -23,9 +23,16 @@ body {
 
     background-image: 
         linear-gradient(grey 1px, transparent 1px),
-        linear-gradient(90deg, grey 1px, transparent 1px),
-        linear-gradient(white 1px, transparent 1px),
-        linear-gradient(90deg, white 1px, transparent 1px);
+        linear-gradient(90deg, grey 1px, transparent 1px);
 
-    background-size: 50px 50px, 50px 50px, 250px 250px, 250px 250px;
+    background-size: 50px 50px, 50px 50px;
+}
+
+#indicador {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    color: ivory;
+    font-size: 15px;
+    font-weight: 100;
 }
